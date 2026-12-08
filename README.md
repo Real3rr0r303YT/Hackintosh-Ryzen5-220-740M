@@ -163,6 +163,10 @@ Docs: [Hardware](docs/HARDWARE.md) · [Kexts](docs/KEXTS.md) · [BIOS](docs/BIOS
 
 [Acidanthera](https://github.com/acidanthera) (OpenCore, Lilu, VirtualSMC, AppleALC, BrcmPatchRAM/BlueToolFixup …) · [AMD-OSX](https://github.com/AMD-OSX) (AMD Vanilla patches) · [kevin8717/TongFang-7840HS-Hackintosh](https://github.com/kevin8717/TongFang-7840HS-Hackintosh) (PhxXhciKick, SSDT-PLUG-ALT, Phoenix booter quirks, 26.4+ patches) · [nullarc](https://github.com/luuumi-dev/nullarc) / [RadeArc](https://github.com/Kreytus/RadeArc) (740M acceleration) · [AirportRTW](https://github.com/souissiak1-maker/AirportRTW) by souissiak1-maker (Realtek Wi-Fi) · RealtekBluetoothFirmware by thegwchr (mirrored by [yan-ad](https://github.com/yan-ad/bt-realtek)) · [SimpleHDA](https://github.com/laobamac/SimpleHDA) by laobamac (AppleHDA on Tahoe) · [OpenCore-Legacy-Patcher](https://github.com/dortania/OpenCore-Legacy-Patcher) by dortania (AMFIPass) · [Dortania guides](https://dortania.github.io/OpenCore-Install-Guide/)
 
+## Support
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-3rr0r303YT-D71921?logo=buymeacoffee&logoColor=white)](https://buymeacoffee.com/3rr0r303YT)
+
 ## License
 
 GPL-3.0, see [LICENSE](LICENSE). Applies to the configuration and docs in this repo only, not to third-party components.
