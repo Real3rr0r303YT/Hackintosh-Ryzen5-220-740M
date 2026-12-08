@@ -18,10 +18,10 @@ if [ $OK = 1 ]; then
     if [ $RC = 0 ]; then
         tell "Stufe 1 OK: die GPU laeuft.\nStufe 2 ist jetzt installiert!\n\nNoch EINMAL neu starten (im OpenCore-Menue Macintosh HD waehlen): danach laeuft der ganze Desktop auf der GPU." note
     else
-        tell "Stufe 1 OK, aber Stufe 2 meldet Fehler $RC.\nWindows starten und Claude 'fertig' schreiben." caution
+        tell "Stufe 1 OK, aber Stufe 2 meldet Fehler $RC.\nWindows starten und 'fertig' melden." caution
     fi
 else
-    tell "Die GPU ist nach Stufe 1 nicht sauber hochgefahren.\nStufe 2 wurde NICHT installiert (Sicherheit).\nWindows starten und Claude 'fertig' schreiben." stop
+    tell "Die GPU ist nach Stufe 1 nicht sauber hochgefahren.\nStufe 2 wurde NICHT installiert (Sicherheit).\nWindows starten und 'fertig' melden." stop
 fi
 rm -f /Library/LaunchDaemons/local.radearc.stage2.plist
 for G in /Volumes/RECOVERY/gpu /Volumes/MACPKG/gpu; do [ -d "$G" ] && { cp "$LOG" "$G/stage2.log"; cp /var/log/phxboot.log "$G/phxboot.log" 2>/dev/null; sync; }; done

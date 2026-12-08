@@ -18,7 +18,7 @@ sudo rm -f /Users/Shared/gpu/phxboot-off   # old kill switch from an interrupted
 echo "== Pruefung (aendert nichts)"
 sudo bash ./install.sh --check 2>&1 | tee "$M/install-check.log"
 if ! grep -q "All checks passed" "$M/install-check.log"; then
-    dialog "Die Pruefung ist fehlgeschlagen, es wurde NICHTS installiert.\n\nWindows starten und Claude 'fertig' schreiben." stop
+    dialog "Die Pruefung ist fehlgeschlagen, es wurde NICHTS installiert.\n\nWindows starten und 'fertig' melden." stop
     exit 1
 fi
 
@@ -26,7 +26,7 @@ echo "== Installation Stufe 1 $WS"
 sudo bash ./install.sh $WS 2>&1 | tee "$M/install-gpu.log"
 RC=${PIPESTATUS[0]}
 sync
-[ "$RC" = 0 ] || { dialog "Installation mit Fehler $RC beendet.\n\nWindows starten und Claude 'fertig' schreiben." caution; exit 1; }
+[ "$RC" = 0 ] || { dialog "Installation mit Fehler $RC beendet.\n\nWindows starten und 'fertig' melden." caution; exit 1; }
 
 echo "== Automatische Anmeldung einschalten (Anmeldebildschirm kann mit GPU-Desktop schwarz bleiben)"
 echo "   Gib gleich dein macOS-Passwort ein (fuer die automatische Anmeldung):"

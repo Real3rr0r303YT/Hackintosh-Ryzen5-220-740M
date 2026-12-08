@@ -36,7 +36,7 @@ fail() {
     save_logs
     say ""
     say "Log gespeichert auf MACPKG: offline-install.log"
-    say "Windows starten und Claude Bescheid geben, der Log wird von dort gelesen."
+    say "Windows starten und Bescheid geben, der Log wird von dort gelesen."
     exit 1
 }
 size_of() { stat -f %z "$1" 2>/dev/null || echo 0; }

@@ -19,13 +19,13 @@ grep -q '256/256 correct' "$R" && D=1
 NAME=$(grep -m1 -o 'AMD Radeon[^(]*(RADV[^)]*)' "$R")
 
 if [ $C = 1 ] && [ $D = 1 ]; then
-    MSG="GPU funktioniert einwandfrei!\n\nTest C (Rechen- und Grafik-Queue): OK\nTest D (Vulkan/RADV): OK\n$NAME\n\nNaechster Schritt: Beschleunigung installieren. Windows starten und Claude Bescheid geben."
+    MSG="GPU funktioniert einwandfrei!\n\nTest C (Rechen- und Grafik-Queue): OK\nTest D (Vulkan/RADV): OK\n$NAME\n\nNaechster Schritt: Beschleunigung installieren. Windows starten und Bescheid geben."
     ICON=note
 elif [ $C = 1 ]; then
-    MSG="Test C OK (GPU rechnet), aber Test D (Vulkan) hat nicht geklappt.\n\nWindows starten und Claude 'fertig' schreiben."
+    MSG="Test C OK (GPU rechnet), aber Test D (Vulkan) hat nicht geklappt.\n\nWindows starten und 'fertig' melden."
     ICON=caution
 else
-    MSG="Test C hat nicht geklappt.\n\nWindows starten und Claude 'fertig' schreiben."
+    MSG="Test C hat nicht geklappt.\n\nWindows starten und 'fertig' melden."
     ICON=stop
 fi
 osascript -e "display dialog \"$MSG\" with title \"Radeon 740M Test\" buttons {\"OK\"} default button 1 with icon $ICON" >/dev/null 2>&1

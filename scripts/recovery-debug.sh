@@ -158,7 +158,7 @@ run ls -laR "$KEXT"
 say ""
 say "Alles bereit. Jetzt wird AirportRTW.kext geladen."
 say "Wenn der PC einfriert: 10 s warten, dann hart ausschalten, Windows starten und"
-say "Claude Bescheid geben (Dateien debug-$TS*.log auf D:)."
+say "Bescheid geben (Dateien debug-$TS*.log auf D:)."
 printf "Enter druecken zum Laden (Ctrl+C = abbrechen) ... "
 read dummy
 
