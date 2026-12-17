@@ -170,3 +170,9 @@ Docs: [Hardware](docs/HARDWARE.md) · [Kexts](docs/KEXTS.md) · [BIOS](docs/BIOS
 ## License
 
 GPL-3.0, see [LICENSE](LICENSE). Applies to the configuration and docs in this repo only, not to third-party components.
+
+## License
+
+Copyright (C) 2026 Real3rr0r303YT
+
+Licensed under the GNU General Public License v3.0 (GPLv3). See [LICENSE](LICENSE).
